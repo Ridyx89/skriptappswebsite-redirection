@@ -1,7 +1,5 @@
 {
-  "framework": null,
-  "buildCommand": "",
-  "redirects": [
-    { "source": "/:path*", "destination": "https://web.skript-apps.workers.dev/:path*", "permanent": false }
+  "routes": [
+    { "src": "/(.*)", "status": 307, "headers": { "Location": "https://web.skript-apps.workers.dev/$1" } }
   ]
 }
